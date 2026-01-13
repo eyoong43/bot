@@ -76,7 +76,7 @@
 		"object-diffy": "^1.0.4",
 		"ora": "^8.2.0",
 		"prisma": "^5.22.0",
-		"semver": "^7.7.1",
+		"semver": "^7.7.2",
 		"short-unique-id": "^4.4.4",
 		"spacetime": "^7.7.0",
 		"terminal-link": "^2.1.1",
